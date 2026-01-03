@@ -1,0 +1,31 @@
+[project]
+name = "todo-console-app"
+version = "0.1.0"
+description = "A simple in-memory todo console application"
+readme = "README.md"
+requires-python = ">=3.13"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/username/todo-console-app"
+"Bug Reports" = "https://github.com/username/todo-console-app/issues"
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = ["-v"]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0.0",
+]

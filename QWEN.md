@@ -1,4 +1,4 @@
-# Qwen Code Rules
+﻿# Qwen Code Rules
 
 This file is generated during init for the selected agent.
 
@@ -208,3 +208,16 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Project-Specific Information
+
+This project is an in-memory todo console application built with Python. Key characteristics:
+
+- Language: Python 3.13+
+- Architecture: Clean architecture with separation of concerns (Models, Services, CLI)
+- Storage: In-memory only (no persistence)
+- Testing: pytest
+- Platform: Cross-platform (Windows, macOS, Linux)
+- Project Type: Single console application
+
+The application allows users to add, view, update, delete, and mark todos as complete/incomplete through a command-line interface.
